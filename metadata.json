@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS AI",
+  "description": "Your Personal AI Career Companion — Discover careers, build personalised roadmaps, learn skills, ship projects, and track opportunities.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
